@@ -6,9 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I'm LIKHITH M, a third-year student, full-stack developer and AI
+          enthusiast who enjoys building intelligent applications, AI models
+          and creative digital experiences. I'm also passionate about video
+          editing and cinematic content creation under my creative identity
+          — Shoot by Siri.
         </p>
       </div>
     </div>

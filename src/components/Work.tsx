@@ -53,23 +53,62 @@ const Work = () => {
           My <span>Work</span>
         </h2>
         <div className="work-flex">
-          {[...Array(6)].map((_value, index) => (
-            <div className="work-box" key={index}>
-              <div className="work-info">
-                <div className="work-title">
-                  <h3>0{index + 1}</h3>
-
-                  <div>
-                    <h4>Project Name</h4>
-                    <p>Category</p>
-                  </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>01</h3>
+                <div>
+                  <h4>JARVIS AI Assistant</h4>
+                  <p>AI / Automation</p>
                 </div>
-                <h4>Tools and features</h4>
-                <p>Javascript, TypeScript, React, Threejs</p>
               </div>
-              <WorkImage image="/images/placeholder.webp" alt="" />
+              <h4>Tools and features</h4>
+              <p>Python, AI Agents, Voice Interaction, System Automation</p>
             </div>
-          ))}
+            <WorkImage image="/images/jarvis-ai.jpg" alt="JARVIS AI Assistant" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>02</h3>
+                <div>
+                  <h4>AURA AI</h4>
+                  <p>AI / Interaction</p>
+                </div>
+              </div>
+              <h4>Tools and features</h4>
+              <p>Python, AI/ML, Intelligent Interaction</p>
+            </div>
+            <WorkImage image="/images/aura-ai.jpg" alt="AURA AI" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>03</h3>
+                <div>
+                  <h4>Spam Detection</h4>
+                  <p>Machine Learning</p>
+                </div>
+              </div>
+              <h4>Tools and features</h4>
+              <p>Python, ML, Classification</p>
+            </div>
+            <WorkImage image="/images/spam-detection.jpg" alt="Spam Detection" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>04</h3>
+                <div>
+                  <h4>Movie Recommendation System</h4>
+                  <p>Machine Learning</p>
+                </div>
+              </div>
+              <h4>Tools and features</h4>
+              <p>Python, ML, Recommendation Algorithms</p>
+            </div>
+            <WorkImage image="/images/movie-recommendation.jpg" alt="Movie Recommendation System" />
+          </div>
         </div>
       </div>
     </div>

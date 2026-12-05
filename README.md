@@ -1,25 +1,3 @@
-# Task: Replace My Portfolio README.md
-
-I want you to completely update the existing `README.md` file in my personal portfolio project.
-
-Use the exact content provided below. Do not create a new README file in another location.
-
-## Important Instructions
-
-1. Replace the entire contents of the existing `README.md`.
-2. Do not include an **Original Design Acknowledgement** section.
-3. Do not mention the original template creator in the README.
-4. Keep the existing `LICENSE` file unchanged.
-5. Do not delete or modify any legally required license notices.
-6. Do not modify any other project files, including source code, components, CSS, images, animations, configurations, or assets.
-7. Do not change the website's design or functionality.
-8. Do not invent additional personal details, achievements, or project features.
-9. After updating, verify that only `README.md` has been modified.
-
----
-
-# README CONTENT
-
 # Likhith M | Personal Developer Portfolio
 
 Welcome to my personal developer portfolio!
